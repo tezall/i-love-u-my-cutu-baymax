@@ -1,0 +1,131 @@
+body {
+  margin: 0;
+  font-family: 'Arial Rounded MT Bold', sans-serif;
+  background: radial-gradient(circle, #ff4b5c, #990000);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Loader */
+#loader {
+  margin-top: 200px;
+}
+
+.progress-bar {
+  width: 60%;
+  height: 20px;
+  background: #330000;
+  margin: 20px auto;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 15px red;
+}
+
+.progress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #ff0000, #ff99aa);
+  box-shadow: 0 0 20px #ff4b5c;
+  transition: width 0.2s;
+}
+
+.title {
+  text-shadow: 0 0 20px #ffcccc;
+  margin-top: 30px;
+}
+
+.baymax-gif {
+  width: 200px;
+  margin-top: 10px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px red;
+}
+
+/* Cake Section */
+.cake-area {
+  margin-top: 40px;
+  position: relative;
+}
+
+.sunflowers {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.cake {
+  width: 200px;
+  height: 120px;
+  background: linear-gradient(#ff9933, #ff6600);
+  margin: auto;
+  border-radius: 20px;
+  position: relative;
+  box-shadow: 0 15px 0 #cc5200, 0 0 30px #ffcc66;
+  cursor: pointer;
+  transition: transform 0.4s;
+}
+
+.cake:hover {
+  transform: scale(1.05);
+}
+
+.frosting {
+  width: 100%;
+  height: 30px;
+  background: #fff5e6;
+  border-radius: 20px 20px 0 0;
+}
+
+.candles {
+  position: absolute;
+  top: -40px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.candle {
+  width: 10px;
+  height: 40px;
+  background: white;
+  position: relative;
+}
+
+.flame {
+  width: 15px;
+  height: 20px;
+  background: yellow;
+  border-radius: 50%;
+  position: absolute;
+  top: -20px;
+  left: -2px;
+  box-shadow: 0 0 20px orange;
+  animation: glow 1s infinite alternate;
+}
+
+@keyframes glow {
+  from { transform: scale(1); }
+  to { transform: scale(1.2); }
+}
+
+/* Knife */
+.knife {
+  font-size: 50px;
+  position: absolute;
+  right: -200px;
+  top: 40px;
+  transition: 1s;
+}
+
+.knife.move {
+  right: 45%;
+}
+
+/* Slice Effect */
+.cake.cut {
+  transform: rotateY(25deg);
+}
